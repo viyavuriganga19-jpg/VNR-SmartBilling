@@ -1,0 +1,4 @@
+project_id = "wslgcqbxxwqlasbwzjyk"
+
+[functions.analyze-bill]
+verify_jwt = false
